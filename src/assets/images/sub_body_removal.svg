@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7f4ef"/>
+      <stop offset="55%" stop-color="#ebe4dc"/>
+      <stop offset="100%" stop-color="#dfd2c8"/>
+    </linearGradient>
+    <linearGradient id="aloe" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#87ab84"/>
+      <stop offset="100%" stop-color="#4e7050"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5df9c"/>
+      <stop offset="100%" stop-color="#a88022"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <!-- Flowing silk linen waves -->
+  <path d="M0 445 Q220 355 440 435 T800 375 L800 600 L0 600 Z" fill="#fffaf5" opacity="0.9"/>
+  <path d="M0 485 Q240 405 470 485 T800 430 L800 600 L0 600 Z" fill="#800020" opacity="0.1"/>
+  <!-- Minimalist soft gold arch -->
+  <path d="M180 510 L180 265 A220 220 0 0 1 620 265 L620 510" fill="none" stroke="url(#gold)" stroke-width="1.8" opacity="0.55"/>
+  <!-- Botanical Aloe Leaves -->
+  <g transform="translate(400, 415)">
+    <path d="M0 0 C-26 -85 -46 -180 -10 -275 C32 -180 28 -85 0 0 Z" fill="url(#aloe)"/>
+    <path d="M-12 0 C-78 -62 -152 -118 -182 -208 C-98 -162 -46 -88 -12 0 Z" fill="#6b8f68"/>
+    <path d="M12 0 C78 -62 152 -118 182 -208 C98 -162 46 -88 12 0 Z" fill="#6b8f68"/>
+    <path d="M0 -30 L0 -235" stroke="#cfe0ca" stroke-width="2" opacity="0.55"/>
+  </g>
+  <!-- Soothing Dew Droplet -->
+  <g transform="translate(384, 210)">
+    <path d="M16 0 Q42 36 16 54 Q-10 36 16 0 Z" fill="#fff9f0" stroke="url(#gold)" stroke-width="2" opacity="0.95"/>
+    <ellipse cx="10" cy="30" rx="4" ry="8" transform="rotate(-15 10 30)" fill="#ffffff"/>
+  </g>
+  <!-- Small burgundy ceramic balm dish -->
+  <g transform="translate(520, 430)">
+    <ellipse cx="52" cy="14" rx="52" ry="14" fill="#a8324c"/>
+    <path d="M0 14 Q0 58 52 58 Q104 58 104 14 Z" fill="#6b001b"/>
+    <ellipse cx="52" cy="14" rx="42" ry="10" fill="#fbf3e8"/>
+  </g>
+</svg>

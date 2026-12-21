@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="72%">
+      <stop offset="0%" stop-color="#330714"/>
+      <stop offset="55%" stop-color="#19030a"/>
+      <stop offset="100%" stop-color="#0b0104"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7e3a8"/>
+      <stop offset="50%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#9b7620"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="44%" r="42%">
+      <stop offset="0%" stop-color="#800020" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#800020" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="270" rx="300" ry="200" fill="url(#halo)"/>
+  <!-- Graceful Curled Silk Lash Extensions Pair -->
+  <g stroke="#fdf5f0" stroke-linecap="round" fill="none">
+    <!-- Left Eyelid & Lashes -->
+    <path d="M135 285 Q245 342 355 282" stroke="url(#gold)" stroke-width="5"/>
+    <g stroke-width="3.2">
+      <path d="M155 292 Q125 268 112 246"/>
+      <path d="M178 302 Q148 265 136 226"/>
+      <path d="M202 310 Q176 258 168 208"/>
+      <path d="M228 314 Q212 252 208 198"/>
+      <path d="M255 314 Q248 250 250 198"/>
+      <path d="M282 310 Q284 252 292 206"/>
+      <path d="M308 302 Q318 256 330 222"/>
+      <path d="M332 292 Q346 264 358 242"/>
+    </g>
+    <!-- Right Eyelid & Lashes -->
+    <path d="M445 282 Q555 342 665 285" stroke="url(#gold)" stroke-width="5"/>
+    <g stroke-width="3.2">
+      <path d="M468 292 Q454 264 442 242"/>
+      <path d="M492 302 Q482 256 470 222"/>
+      <path d="M518 310 Q516 252 508 206"/>
+      <path d="M545 314 Q552 250 550 198"/>
+      <path d="M572 314 Q588 252 592 198"/>
+      <path d="M598 310 Q624 258 632 208"/>
+      <path d="M622 302 Q652 265 664 226"/>
+      <path d="M645 292 Q675 268 688 246"/>
+    </g>
+  </g>
+  <!-- Gold Lash Tweezers -->
+  <g transform="translate(300, 442) rotate(-8)">
+    <path d="M0 10 L170 4 L210 10" stroke="url(#gold)" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path d="M0 16 L170 20 L210 12" stroke="url(#gold)" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <circle cx="8" cy="13" r="6" fill="url(#gold)"/>
+  </g>
+  <!-- Soft Stars -->
+  <g fill="#f6e0a4">
+    <path d="M400 160 Q405 142 410 160 Q428 165 410 170 Q405 188 400 170 Q382 165 400 160 Z"/>
+    <circle cx="240" cy="150" r="3" opacity="0.7"/>
+    <circle cx="560" cy="150" r="3" opacity="0.7"/>
+  </g>
+  <rect x="30" y="30" width="740" height="540" rx="18" fill="none" stroke="url(#gold)" stroke-width="1" opacity="0.25"/>
+</svg>

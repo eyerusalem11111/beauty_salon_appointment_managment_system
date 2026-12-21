@@ -1,0 +1,6 @@
+{
+  "name": "BSAMS — Velvet & Marble Salon",
+  "description": "24-hour Beauty Salon Appointment Management System with role-based workflows for customers, stylists, and salon administrators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

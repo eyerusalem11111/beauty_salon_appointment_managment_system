@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="72%">
+      <stop offset="0%" stop-color="#3a0a18"/>
+      <stop offset="55%" stop-color="#1e040c"/>
+      <stop offset="100%" stop-color="#0e0206"/>
+    </radialGradient>
+    <radialGradient id="ringGlow" cx="50%" cy="44%" r="36%">
+      <stop offset="0%" stop-color="#ffd9c4" stop-opacity="0.32"/>
+      <stop offset="60%" stop-color="#d4af37" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#800020" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f6e0a4"/>
+      <stop offset="50%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#9e7720"/>
+    </linearGradient>
+    <linearGradient id="burg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#b01e42"/>
+      <stop offset="100%" stop-color="#5a0016"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="400" cy="260" r="260" fill="url(#ringGlow)"/>
+  <!-- Studio Ring Light -->
+  <circle cx="400" cy="260" r="158" fill="none" stroke="url(#gold)" stroke-width="10" opacity="0.9"/>
+  <circle cx="400" cy="260" r="142" fill="none" stroke="#fff2e2" stroke-width="3" opacity="0.7"/>
+  <circle cx="400" cy="260" r="176" fill="none" stroke="#d4af37" stroke-width="1" stroke-dasharray="6 10" opacity="0.4"/>
+  <!-- Camera aperture iris hint -->
+  <g stroke="url(#gold)" stroke-width="1.5" fill="none" opacity="0.35">
+    <circle cx="400" cy="260" r="88"/>
+    <path d="M400 172 L455 245 M476 216 L445 305 M476 304 L388 335 M400 348 L345 275 M324 304 L355 215 M324 216 L412 185"/>
+  </g>
+  <!-- Velvet Lipstick & Brush Silhouette centered -->
+  <g transform="translate(362, 185)">
+    <rect x="20" y="102" width="36" height="66" rx="4" fill="#1a060b" stroke="url(#gold)" stroke-width="2"/>
+    <rect x="24" y="76" width="28" height="28" fill="url(#gold)"/>
+    <path d="M27 76 L27 36 Q38 14 49 44 L49 76 Z" fill="url(#burg)"/>
+    <path d="M31 72 L31 38 Q38 22 42 36" fill="none" stroke="#ff9db5" stroke-width="2" opacity="0.5"/>
+  </g>
+  <!-- Light stand -->
+  <rect x="394" y="418" width="12" height="90" fill="url(#gold)" opacity="0.75"/>
+  <path d="M330 538 L400 490 L470 538" stroke="url(#gold)" stroke-width="4" fill="none" opacity="0.75"/>
+  <!-- Editorial studio sparkles -->
+  <g fill="#f6e0a4">
+    <path d="M225 180 Q230 165 235 180 Q250 185 235 190 Q230 205 225 190 Q210 185 225 180 Z"/>
+    <path d="M565 195 Q569 183 573 195 Q585 199 573 203 Q569 215 565 203 Q553 199 565 195 Z"/>
+    <path d="M525 350 Q528 342 531 350 Q539 353 531 356 Q528 364 525 356 Q517 353 525 350 Z" opacity="0.7"/>
+    <circle cx="262" cy="330" r="3" opacity="0.6"/>
+  </g>
+  <rect x="32" y="32" width="736" height="536" rx="18" fill="none" stroke="url(#gold)" stroke-width="1" opacity="0.25"/>
+</svg>

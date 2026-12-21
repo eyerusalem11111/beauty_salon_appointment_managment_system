@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="35%" r="75%">
+      <stop offset="0%" stop-color="#fdf4f6"/>
+      <stop offset="55%" stop-color="#f2dde2"/>
+      <stop offset="100%" stop-color="#dfc0c8"/>
+    </radialGradient>
+    <linearGradient id="nailBurg" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#a81d40"/>
+      <stop offset="55%" stop-color="#800020"/>
+      <stop offset="100%" stop-color="#470011"/>
+    </linearGradient>
+    <linearGradient id="nailNude" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#fff0eb"/>
+      <stop offset="60%" stop-color="#f2cfc4"/>
+      <stop offset="100%" stop-color="#dba799"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5df9c"/>
+      <stop offset="50%" stop-color="#cfa535"/>
+      <stop offset="100%" stop-color="#96721f"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <!-- Marble arch backdrop -->
+  <path d="M180 540 L180 260 A220 220 0 0 1 620 260 L620 540 Z" fill="#fffaf8" stroke="url(#gold)" stroke-width="2" opacity="0.85"/>
+  <!-- 5 Sculpted Almond Gel Nail Extensions on Fan Display -->
+  <g transform="translate(400, 390)">
+    <g transform="rotate(-44)">
+      <path d="M-24 0 L-26 -140 Q0 -218 26 -140 L24 0 Z" fill="url(#nailNude)" stroke="url(#gold)" stroke-width="1.5"/>
+      <path d="M-20 -138 Q0 -195 20 -138" fill="none" stroke="url(#gold)" stroke-width="3"/>
+      <path d="M-10 -65 L-10 -135" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
+    </g>
+    <g transform="rotate(-22)">
+      <path d="M-24 0 L-26 -160 Q0 -240 26 -160 L24 0 Z" fill="url(#nailBurg)" stroke="url(#gold)" stroke-width="1.5"/>
+      <path d="M-12 -75 L-12 -152" stroke="#ffb3c6" stroke-width="3.5" stroke-linecap="round" opacity="0.5"/>
+    </g>
+    <g transform="rotate(0)">
+      <path d="M-26 0 L-28 -182 Q0 -268 28 -182 L26 0 Z" fill="url(#nailBurg)" stroke="url(#gold)" stroke-width="2"/>
+      <path d="M0 -40 L0 -208" stroke="url(#gold)" stroke-width="2.5"/>
+      <path d="M-14 -88 L-14 -175" stroke="#ffc4d3" stroke-width="4" stroke-linecap="round" opacity="0.45"/>
+    </g>
+    <g transform="rotate(22)">
+      <path d="M-24 0 L-26 -160 Q0 -240 26 -160 L24 0 Z" fill="url(#nailNude)" stroke="url(#gold)" stroke-width="1.5"/>
+      <path d="M-19 -148 Q0 -212 19 -148" fill="none" stroke="#800020" stroke-width="5"/>
+      <path d="M-10 -75 L-10 -142" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+    </g>
+    <g transform="rotate(44)">
+      <path d="M-24 0 L-26 -140 Q0 -218 26 -140 L24 0 Z" fill="url(#nailBurg)" stroke="url(#gold)" stroke-width="1.5"/>
+      <path d="M-11 -62 L-11 -132" stroke="#ffb3c6" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+    </g>
+    <!-- Gold clasp disc -->
+    <circle cx="0" cy="0" r="32" fill="url(#gold)" stroke="#fff" stroke-width="3"/>
+    <circle cx="0" cy="0" r="14" fill="#800020"/>
+  </g>
+  <!-- Sparkles -->
+  <g fill="#d4af37">
+    <path d="M235 160 Q240 144 245 160 Q261 165 245 170 Q240 186 235 170 Q219 165 235 160 Z"/>
+    <path d="M555 175 Q559 162 563 175 Q576 179 563 183 Q559 196 555 183 Q542 179 555 175 Z"/>
+  </g>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="72%">
+      <stop offset="0%" stop-color="#fffaf5"/>
+      <stop offset="65%" stop-color="#f3e6e4"/>
+      <stop offset="100%" stop-color="#e1ccd0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f6e1a4"/>
+      <stop offset="50%" stop-color="#cfa231"/>
+      <stop offset="100%" stop-color="#96701b"/>
+    </linearGradient>
+    <pattern id="tilf" x="0" y="0" width="48" height="48" patternUnits="userSpaceOnUse">
+      <polygon points="24,4 44,24 24,44 4,24" fill="none" stroke="#800020" stroke-width="2.5"/>
+      <polygon points="24,12 36,24 24,36 12,24" fill="none" stroke="#d4af37" stroke-width="2"/>
+      <circle cx="24" cy="24" r="3" fill="#800020"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <!-- Traditional Habesha Kemis Tilf Borders Top & Bottom -->
+  <rect x="0" y="42" width="800" height="48" fill="url(#tilf)" opacity="0.85"/>
+  <line x1="0" y1="38" x2="800" y2="38" stroke="url(#gold)" stroke-width="4"/>
+  <line x1="0" y1="94" x2="800" y2="94" stroke="url(#gold)" stroke-width="4"/>
+  <rect x="0" y="510" width="800" height="48" fill="url(#tilf)" opacity="0.85"/>
+  <line x1="0" y1="506" x2="800" y2="506" stroke="url(#gold)" stroke-width="4"/>
+  <line x1="0" y1="562" x2="800" y2="562" stroke="url(#gold)" stroke-width="4"/>
+  <!-- Graceful Bridal Party Trio Silhouettes -->
+  <g transform="translate(400, 315)">
+    <!-- Center medallion -->
+    <circle cx="0" cy="-12" r="145" fill="#800020" opacity="0.09" stroke="url(#gold)" stroke-width="2"/>
+    <!-- Two joyful floral bouquets / celebration glasses -->
+    <g transform="translate(-52, 10) rotate(-14)">
+      <path d="M-24 -75 L24 -75 L14 8 L-14 8 Z" fill="#fffaf0" stroke="url(#gold)" stroke-width="3"/>
+      <path d="M-19 -48 L19 -48 L13 5 L-13 5 Z" fill="#f3d58d" opacity="0.65"/>
+      <line x1="0" y1="8" x2="0" y2="92" stroke="url(#gold)" stroke-width="4"/>
+      <ellipse cx="0" cy="94" rx="28" ry="8" fill="url(#gold)"/>
+    </g>
+    <g transform="translate(52, 10) rotate(14)">
+      <path d="M-24 -75 L24 -75 L14 8 L-14 8 Z" fill="#fffaf0" stroke="url(#gold)" stroke-width="3"/>
+      <path d="M-19 -48 L19 -48 L13 5 L-13 5 Z" fill="#f3d58d" opacity="0.65"/>
+      <line x1="0" y1="8" x2="0" y2="92" stroke="url(#gold)" stroke-width="4"/>
+      <ellipse cx="0" cy="94" rx="28" ry="8" fill="url(#gold)"/>
+    </g>
+    <!-- Clinking sparkle burst -->
+    <g fill="#d4af37">
+      <path d="M0 -98 Q6 -118 12 -98 Q32 -92 12 -86 Q6 -66 0 -86 Q-20 -92 0 -98 Z"/>
+      <circle cx="-18" cy="-125" r="4"/>
+      <circle cx="28" cy="-122" r="3"/>
+    </g>
+    <!-- Burgundy silk bow accent -->
+    <path d="M-40 128 Q0 96 40 128 Q0 144 -40 128 Z" fill="#800020"/>
+  </g>
+</svg>
